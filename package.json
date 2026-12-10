@@ -1,0 +1,16 @@
+{
+  "name": "image-compressor",
+  "version": "1.0.0",
+  "description": "Simple image compressor",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^26.18.0"
+  }
+}
