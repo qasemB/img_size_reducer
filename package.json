@@ -2,15 +2,28 @@
   "name": "image-compressor",
   "version": "1.0.0",
   "description": "Simple image compressor",
+  "author": "imagecompressor",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.example.imagecompressor",
+    "productName": "Image Compressor",
+    "asarUnpack": [
+      "node_modules/sharp/**",
+      "node_modules/@img/**"
+    ],
+    "win": {
+      "target": ["nsis", "portable"]
+    }
   },
   "dependencies": {
     "sharp": "^0.33.5"
   },
   "devDependencies": {
     "electron": "^33.0.0",
-    "electron-builder": "^26.18.0"
+    "electron-builder": "^25.0.0"
   }
 }
